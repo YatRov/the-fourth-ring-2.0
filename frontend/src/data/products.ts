@@ -18,7 +18,7 @@ export const products: Product[] = [ //test
     },
     {
         id: 2,
-        name: 'LED Interior Lighting',
+        name: 'LED Lighting',
         category: 'Electronics',
         price: 179.99,
         description: 'Modern ambient lighting for your vehicle.',

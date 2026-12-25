@@ -1,5 +1,6 @@
 import type { Product } from '../data/products'
 import './ProductCard.css'
+import { Link } from 'react-router-dom'
 
 interface ProductCardProps {
     product: Product
@@ -26,9 +27,9 @@ function ProductCard({ product }: ProductCardProps) {
                         {product.price.toFixed(2)} zł
                     </span>
 
-                    <button type='button'>
+                    <Link to={`/product/${product.id}`} className='product-card__button'>
                         VIEW PRODUCT
-                    </button>
+                    </Link>
                 </div>
             </div>
         </article>

@@ -70,17 +70,19 @@
     font-weight: 600;
 }
 
-.product-card__bottom button {
+.product-card__bottom .product-card__bottom {
+    display: inline-block;
     padding: 10px 14px;
     border: 1px solid var(--accent);
     background: transparent;
     color: var(--text);
     font-size: 10px;
     letter-spacing: 1px;
+    text-decoration: none;
     transition: background 0.3s ease;
 }
 
-.product-card__bottom button:hover {
+.product-card__bottom .product-card__bottom:hover {
     background: var(--accent);
     color: #080808;
 }
